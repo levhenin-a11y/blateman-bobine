@@ -13,19 +13,16 @@
         "nav_and_heading2": {
             "menu": "Menu",
             "news": "Niouzz",
-            "characters": "Les Personnages",
-            "series": "La Série",
-            "albums": "Les Albums",
-            "authors": "Les Auteurs",
+            "characters": "Personnages",
+            "series": "Série",
+            "albums": "Albums",
+            "authors": "Auteurs",
             "contact": "Contact",
             "goodies": "Goodies",
             "order": "Commande"
         },
         "heading3": {
-            "want_album": "Tu veux un album?",
-            "goodie_1_title": "Goodies Article 1",
-            "goodie_2_title": "Goodies Article 2",
-            "goodie_3_title": "Goodies Article 3"
+            "want_album": "Tu veux un album?"
         },
         "heading4": {
             "characters_signaletic": "Fiche Signalétique"
@@ -42,6 +39,17 @@
             "characters_testimony": "Blateman est un personnage hilarant et unique. Ses aventures sont toujours pleines de surprises et de rires. Je recommande vivement de suivre ses péripéties! - Un fan enthousiaste",
             "characters_description-bobine": "Bobine, lui, est un gamin aux cheveux jaunes et à la dentition imposante. Pas une belle gueule donc, pour une Bobine! Mais il est futé, parfois un brin roublard, et surtout débrouillard et perspicace.Sa motivation est sans bornes; c’est auprès de Blateman, son maître de stage, qu’il compte apprendre les ficelles du métier de super-héros… À moins que ce ne soit le contraire, Bobine qui apprend à Blateman ?! Le disciple peut parfois dépasser le maître ! Le tandem « B & B », c’est de la dynamite et c’est la combinaison parfaite pour vous faire vivre de folles aventures, rire et voyager, au gré de leurs péripéties hautes en couleur.",
             "characters_description-blateman": "Blateman est à l’aventure ce que Batman est à la chauve-souris… Euh, comprenez-y ce que vous voudrez. Blateman est un super-héros qui flirte souvent avec le super-zéro! Malgré ses pouvoirs extraordinaires et les tours qu’il cache dans ses Blat-Sacoches, il doit souvent compter sur son assistant, Bobine, pour rattraper ses bévues. C’est qu’elle a 4 mains gauches, la pauvre blatte de compet’…"
+        },
+        "signing": {
+            "signing": "Dédicaces",
+            "signing_future": "Dédicaces Futures",
+            "signing_item_img_alt": "Séance de dédicace - Blateman & Bobine",
+            "signing_item_info": "Informations sur l'évènement",
+            "signing_item_meet_us": "Viens nous rencontrer lors de nos séances de dédicaces et découvre nos albums en personne !",
+            "signing_item_1_info": "Hotton Les Bulles 29/08/2025",
+            "signing_item_2_info": "Crotte Les Bulles 29/08/2025",
+            "signing_item_3_info": "Rencontre d'auteur 29/11/2026",
+            "signing_facebook_title": "Suivez Blateman & Bobine sur Facebook"
         }
     }
 }

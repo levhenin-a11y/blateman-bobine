@@ -60,7 +60,27 @@ async function loadTranslations(lang, applyToDom = true) {
     if (applyToDom) {
       document.querySelectorAll('[data-i18n]').forEach((el) => {
         const key = el.getAttribute('data-i18n');
-        if (currentTranslations[key]) el.textContent = currentTranslations[key];
+        const translation = currentTranslations[key];
+
+        if (!translation) {
+          return;
+        }
+
+        const textNode = Array.from(el.childNodes).find((node) => node.nodeType === Node.TEXT_NODE);
+
+        if (textNode) {
+          textNode.textContent = translation;
+          return;
+        }
+
+        if (el.children.length === 0) {
+          el.textContent = translation;
+          return;
+        }
+
+        const span = document.createElement('span');
+        span.textContent = translation;
+        el.appendChild(span);
       });
 
       document.querySelectorAll('[data-i18n-placeholder]').forEach((el) => {
@@ -81,6 +101,11 @@ async function loadTranslations(lang, applyToDom = true) {
       document.querySelectorAll('[data-i18n-title]').forEach((el) => {
         const key = el.getAttribute('data-i18n-title');
         if (currentTranslations[key]) el.setAttribute('title', currentTranslations[key]);
+      });
+
+      document.querySelectorAll('[data-i18n-aria-label]').forEach((el) => {
+        const key = el.getAttribute('data-i18n-aria-label');
+        if (currentTranslations[key]) el.setAttribute('aria-label', currentTranslations[key]);
       });
     }
 
