@@ -59,7 +59,7 @@
             <div>
                 <nav id="top-menu" class="relative mb-8 flex h-16 justify-center bg-teal-alt-500 px-0 py-4 text-white md:h-22">
                     <div class="top-menu-links flex w-full items-center justify-center gap-3 px-4 md:gap-6">
-                        <div class="top-menu-toggle-wrapper absolute left-4 top-4 z-50 flex items-center md:hidden">
+                        <div class="top-menu-toggle-wrapper absolute left-4 top-1/2 z-50 flex -translate-y-1/2 items-center">
                             <button id="top-menu-toggle" type="button" class="inline-flex items-center justify-center rounded border border-white p-2 text-white transition-colors duration-200 hover:bg-white/10" aria-controls="top-menu-list" aria-expanded="false" aria-label="Ouvrir le menu">
                                 <span class="hidden" data-i18n="menu">Menu</span>
                                 <svg class="menu-icon-open h-5 w-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
@@ -70,7 +70,7 @@
                                 </svg>
                             </button>
                         </div>
-                        <ul id="top-menu-list" class="mt-12 hidden w-full flex-col pt-4 text-center md:mt-0 md:flex md:w-auto md:flex-row md:items-center md:justify-center md:space-x-6 md:pt-0 md:space-y-0">
+                        <ul id="top-menu-list" class="mt-12 hidden w-full flex-col pt-4 text-center">
                             <li>
                                 <a href="#news" data-i18n="news">Niouzz</a>
                             </li>
@@ -97,7 +97,7 @@
                             </li>
                         </ul>
                     </div>
-                    <div class="language-switch absolute right-6 top-3 z-50 flex shrink-0 items-center gap-2 rounded-full border border-white/30 bg-white/5 p-1 text-xs font-semibold uppercase tracking-[0.12em] text-white/80 md:top-1/2 md:-translate-y-1/2 md:text-[0.7rem]" aria-label="Choix de langue">
+                    <div class="language-switch absolute right-6 md:top-1/2 z-50 flex md:-translate-y-1/2 shrink-0 items-center gap-2 rounded-full border border-white/30 bg-white/5 p-1 text-xs font-semibold uppercase tracking-[0.12em] text-white/80 md:text-[0.7rem]" aria-label="Choix de langue">
                         <!-- Boutons de langue avec l'attribut data-lang -->
                         <!-- Le bouton actif aura data-active="true" -->
                         <button type="button" class="lang-option rounded-full px-2.5 py-1.5 transition-all duration-200 hover:bg-white/10 data-[active=true]:bg-white data-[active=true]:text-teal-alt-500 data-[active=true]:shadow-sm" data-lang="fr" aria-pressed="true" aria-current="true" data-active="true">
@@ -478,7 +478,7 @@
         <!-- END of GOODIES -->
         <!-- START of FOOTER-->
         <footer class="footer bg-teal-alt-500 text-white py-4 md:px-6">
-            <div class="footer-container flex flex-col md:flex-row gap-4 items-center text-center md:justify-around">
+            <div class="footer-container flex flex-col flex-wrap md:flex-row gap-4 items-center text-center md:justify-around">
                 <div class="footer-logo">
                     <h1 class="text-6xl font-bold hidden" data-i18n="title">Blateman & Bobine - la BD des Super-Zéros</h1>
                     <a href="#" title="Back to Home" data-i18n-title="back_to_home"><img src="./img/logo-site.png" alt="Blateman & Bobine Logo" class="footer-logo-image w-32 h-32 mx-auto block" data-i18n-alt="blateman_bobine_logo_alt"></a>
@@ -568,7 +568,7 @@
         </footer>
         <!-- END of GOODIES-->
         <style>
-            @media (max-width: 767px) {
+            @media (max-width: 1023px) {
                 #top-menu {
                     transition: background-color 0.32s ease, opacity 0.32s ease, transform 0.32s ease;
                 }
@@ -672,12 +672,54 @@
                     transform: rotate(180deg) scale(1.06);
                 }
 
+                #top-menu.is-open .top-menu-toggle-wrapper {
+                    top: 2rem;
+                    left: 1rem;
+                    right: auto;
+                    transform: none;
+                }
+
                 #top-menu-toggle {
                     background: rgba(255, 255, 255, 0.06);
                     border: 1px solid rgba(255, 255, 255, 0.2);
                     box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
                     backdrop-filter: blur(8px);
                     -webkit-backdrop-filter: blur(8px);
+                }
+            }
+
+            @media (min-width: 768px) and (max-width: 1023px) {
+                #top-menu.is-open .top-menu-toggle-wrapper {
+                    top: 2rem;
+                    left: 2rem;
+                    transform: none;
+                }
+
+                #top-menu.is-open .language-switch {
+                    top: 2rem;
+                    right: 2rem;
+                    transform: none;
+                }
+            }
+
+            @media (min-width: 1024px) {
+                .top-menu-toggle-wrapper {
+                    display: none;
+                }
+
+                #top-menu-list,
+                #top-menu-list.hidden {
+                    display: flex !important;
+                    position: static;
+                    width: auto;
+                    margin-top: 0;
+                    padding-top: 0;
+                    flex-direction: row;
+                    align-items: center;
+                    justify-content: center;
+                    gap: 1.5rem;
+                    opacity: 1;
+                    transform: none;
                 }
             }
         </style>
@@ -763,7 +805,7 @@
 
                 topMenuList.querySelectorAll('a').forEach((link) => {
                     link.addEventListener('click', () => {
-                        if (window.innerWidth < 768) {
+                        if (window.innerWidth < 1024) {
                             closeMobileMenu();
                         }
                     });
@@ -771,7 +813,7 @@
             }
 
             window.addEventListener('resize', () => {
-                if (window.innerWidth >= 768) {
+                if (window.innerWidth >= 1024) {
                     closeMobileMenu();
                 }
             });
