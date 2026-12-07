@@ -107,6 +107,10 @@ async function loadTranslations(lang, applyToDom = true) {
         const key = el.getAttribute('data-i18n-aria-label');
         if (currentTranslations[key]) el.setAttribute('aria-label', currentTranslations[key]);
       });
+      document.querySelectorAll('[data-i18n-html]').forEach((el) => {
+        const key = el.getAttribute('data-i18n-html');
+        if (currentTranslations[key]) el.innerHTML = currentTranslations[key];
+      });
     }
 
     document.documentElement.lang = lang;

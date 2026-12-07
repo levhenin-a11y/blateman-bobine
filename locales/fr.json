@@ -20,7 +20,9 @@
             "contact": "Contact",
             "goodies": "Goodies",
             "order": "Commande"
-        },
+        }
+    },
+    "headings": {
         "heading3": {
             "want_album": "Tu veux un album?"
         },
@@ -33,12 +35,47 @@
         },
         "facebook": {
             "facebook_post": "Publication depuis Facebook Vincent Henin - Vhenin"
-        },
-        "characters": {
+        }
+    },
+    "characters": {
+        "general": {
             "characters_introduction": "Hello,I’m Blateman! Je suis le cousin de Batman. Le vrai. Ce dernier a fait bien des efforts pour cacher mon existence! Mais en vain, grâce au dessinateur Vhenin et au scénariste Tarek, je sors de l’ombre… pour le meilleur et pour le rire! Suis mes aventures, tu ne le regretteras pas…",
             "characters_testimony": "Blateman est un personnage hilarant et unique. Ses aventures sont toujours pleines de surprises et de rires. Je recommande vivement de suivre ses péripéties! - Un fan enthousiaste",
-            "characters_description-bobine": "Bobine, lui, est un gamin aux cheveux jaunes et à la dentition imposante. Pas une belle gueule donc, pour une Bobine! Mais il est futé, parfois un brin roublard, et surtout débrouillard et perspicace.Sa motivation est sans bornes; c’est auprès de Blateman, son maître de stage, qu’il compte apprendre les ficelles du métier de super-héros… À moins que ce ne soit le contraire, Bobine qui apprend à Blateman ?! Le disciple peut parfois dépasser le maître ! Le tandem « B & B », c’est de la dynamite et c’est la combinaison parfaite pour vous faire vivre de folles aventures, rire et voyager, au gré de leurs péripéties hautes en couleur.",
+            "characters_description-bobine": "Bobine, lui, est un gamin aux cheveux jaunes et à la dentition imposante. Pas une belle gueule donc, pour une Bobine! Mais il est futé, parfois un brin roublard, et surtout débrouillard et perspicace.Sa motivation est sans bornes; c’est auprès de Blateman, son maître de stage, qu’il compte apprendre les ficelles du métier de super-héros… À moins que ce ne soit le contraire, Bobine qui apprend à Blateman ?! Le disciple peut parfois dépasser le maître ! Le tandem « B & B », c’est de la dynamite et c’est la combinaison parfaite pour vous faire vivre de folles aventures, rire et voyager, au gré de leurs péripéties hautes en couleur."
+        },
+        "blateman": {
+            "characters_signaletic-civic-name-blateman": "<strong>Nom civil:</strong> Blateman Devon Johnny",
+            "characters_signaletic-scientific-name-blateman": "<strong>Nom scientifique:</strong> Blattella Vheninsis Supra Stupidum",
+            "characters_signaletic-classification-blateman": "<strong>Classification:</strong> mutant urbain de type héroïco-involontaire",
+            "characters_signaletic-place-of-birth-blateman": "<strong>Lieu de naissance:</strong> Whitepage, Pencilvania, U.S.A.",
+            "characters_signaletic-origin-blateman": "<strong>Origine:</strong> exposition accidentelle à des ondes de stupidité concentrée",
+            "characters_signaletic-physical-characteristics-blateman": "<strong>Caractéristiques physiques:</strong> quatre ‘mains gauches‘ (aucune réellement utile), yeux globulaux, membrane plasmique et jambes poilues",
+            "characters_signaletic-psychological-profile-blateman": "<strong>Profil psychologique:</strong> arrogant, maladroit… mais secrètement attendrissant",
+            "characters_signaletic-notable-feature-blateman": "<strong>Particularité notable:</strong> se croit génial, agit comme un désastre",
+            "characters_signaletic-danger-level-blateman": "<strong>Niveau de dangerosité:</strong> élevé pour lui-même, modéré pour les autres",
             "characters_description-blateman": "Blateman est à l’aventure ce que Batman est à la chauve-souris… Euh, comprenez-y ce que vous voudrez. Blateman est un super-héros qui flirte souvent avec le super-zéro! Malgré ses pouvoirs extraordinaires et les tours qu’il cache dans ses Blat-Sacoches, il doit souvent compter sur son assistant, Bobine, pour rattraper ses bévues. C’est qu’elle a 4 mains gauches, la pauvre blatte de compet’…"
+        },
+        "bobine": {
+            "characters_signaletic-civic-name-bobine": "<strong>Nom civil:</strong> Bobine Phil Shakya",
+            "characters_signaletic-scientific-name-bobine": "<strong>Nom scientifique:</strong> Homo Sapiens Sapiens Tarekensis",
+            "characters_signaletic-classification-bobine": "<strong>Classification:</strong> humain amélioré par excès de style",
+            "characters_signaletic-place-of-birth-bobine": "<strong>Lieu de naissance:</strong> Crayonville, Connecthaircut, U.S.A.",
+            "characters_signaletic-origin-bobine": "<strong>Origine:</strong> mutation capillaire inexpliquée dès la naissance",
+            "characters_signaletic-physical-characteristics-bobine": "<strong>Caractéristiques physiques:</strong> dentition surdimensionnée, chevelure jaune ultra-abondante",
+            "characters_signaletic-psychological-profile-bobine": "<strong>Profil psychologique:</strong> enthousiaste, loyal… parfois trop",
+            "characters_signaletic-notable-feature-bobine": "<strong>Particularité notable:</strong> sourit même en situation de catastrophe",
+            "characters_signaletic-danger-level-bobine": "<strong>Niveau de dangerosité:</strong> en formation, mais déjà dangereusement talentueux"
+        },
+        "dump": {
+            "characters_signaletic-civic-name-dump": "<strong>Nom civil:</strong> à faire",
+            "characters_signaletic-scientific-name-dump": "<strong>Nom scientifique:</strong> à faire",
+            "characters_signaletic-classification-dump": "<strong>Classification:</strong> à faire",
+            "characters_signaletic-place-of-birth-dump": "<strong>Lieu de naissance:</strong> à faire",
+            "characters_signaletic-origin-dump": "<strong>Origine:</strong> à faire",
+            "characters_signaletic-physical-characteristics-dump": "<strong>Caractéristiques physiques:</strong> à faire",
+            "characters_signaletic-psychological-profile-dump": "<strong>Profil psychologique:</strong> à faire",
+            "characters_signaletic-notable-feature-dump": "<strong>Particularité notable:</strong> à faire",
+            "characters_signaletic-danger-level-dump": "<strong>Niveau de dangerosité:</strong> à faire"
         },
         "signing": {
             "signing": "Dédicaces",
