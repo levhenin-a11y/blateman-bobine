@@ -41,7 +41,8 @@
         "general": {
             "characters_introduction": "Hello,I’m Blateman! Je suis le cousin de Batman. Le vrai. Ce dernier a fait bien des efforts pour cacher mon existence! Mais en vain, grâce au dessinateur Vhenin et au scénariste Tarek, je sors de l’ombre… pour le meilleur et pour le rire! Suis mes aventures, tu ne le regretteras pas…",
             "characters_testimony": "Blateman est un personnage hilarant et unique. Ses aventures sont toujours pleines de surprises et de rires. Je recommande vivement de suivre ses péripéties! - Un fan enthousiaste",
-            "characters_description-bobine": "Bobine, lui, est un gamin aux cheveux jaunes et à la dentition imposante. Pas une belle gueule donc, pour une Bobine! Mais il est futé, parfois un brin roublard, et surtout débrouillard et perspicace.Sa motivation est sans bornes; c’est auprès de Blateman, son maître de stage, qu’il compte apprendre les ficelles du métier de super-héros… À moins que ce ne soit le contraire, Bobine qui apprend à Blateman ?! Le disciple peut parfois dépasser le maître ! Le tandem « B & B », c’est de la dynamite et c’est la combinaison parfaite pour vous faire vivre de folles aventures, rire et voyager, au gré de leurs péripéties hautes en couleur."
+            "characters_description-bobine": "Bobine, lui, est un gamin aux cheveux jaunes et à la dentition imposante. Pas une belle gueule donc, pour une Bobine! Mais il est futé, parfois un brin roublard, et surtout débrouillard et perspicace.Sa motivation est sans bornes; c’est auprès de Blateman, son maître de stage, qu’il compte apprendre les ficelles du métier de super-héros… À moins que ce ne soit le contraire, Bobine qui apprend à Blateman ?! Le disciple peut parfois dépasser le maître ! Le tandem « B & B », c’est de la dynamite et c’est la combinaison parfaite pour vous faire vivre de folles aventures, rire et voyager, au gré de leurs péripéties hautes en couleur.",
+            "characters_description-blateman": "Blateman est à l’aventure ce que Batman est à la chauve-souris… Euh, comprenez-y ce que vous voudrez. Blateman est un super-héros qui flirte souvent avec le super-zéro! Malgré ses pouvoirs extraordinaires et les tours qu’il cache dans ses Blat-Sacoches, il doit souvent compter sur son assistant, Bobine, pour rattraper ses bévues. C’est qu’elle a 4 mains gauches, la pauvre blatte de compet’…"
         },
         "blateman": {
             "characters_signaletic-civic-name-blateman": "<strong>Nom civil:</strong> Blateman Devon Johnny",
@@ -52,8 +53,7 @@
             "characters_signaletic-physical-characteristics-blateman": "<strong>Caractéristiques physiques:</strong> quatre ‘mains gauches‘ (aucune réellement utile), yeux globulaux, membrane plasmique et jambes poilues",
             "characters_signaletic-psychological-profile-blateman": "<strong>Profil psychologique:</strong> arrogant, maladroit… mais secrètement attendrissant",
             "characters_signaletic-notable-feature-blateman": "<strong>Particularité notable:</strong> se croit génial, agit comme un désastre",
-            "characters_signaletic-danger-level-blateman": "<strong>Niveau de dangerosité:</strong> élevé pour lui-même, modéré pour les autres",
-            "characters_description-blateman": "Blateman est à l’aventure ce que Batman est à la chauve-souris… Euh, comprenez-y ce que vous voudrez. Blateman est un super-héros qui flirte souvent avec le super-zéro! Malgré ses pouvoirs extraordinaires et les tours qu’il cache dans ses Blat-Sacoches, il doit souvent compter sur son assistant, Bobine, pour rattraper ses bévues. C’est qu’elle a 4 mains gauches, la pauvre blatte de compet’…"
+            "characters_signaletic-danger-level-blateman": "<strong>Niveau de dangerosité:</strong> élevé pour lui-même, modéré pour les autres"
         },
         "bobine": {
             "characters_signaletic-civic-name-bobine": "<strong>Nom civil:</strong> Bobine Phil Shakya",
