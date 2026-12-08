@@ -42,7 +42,8 @@
             "characters_introduction": "Hallo, ik ben Blateman! Ik ben de neef van Batman – de echte, welteverstaan. Hij heeft alles op alles gezet om mijn bestaan ​​geheim te houden! Maar dat was allemaal tevergeefs: dankzij tekenaar Vhenin en scenarioschrijver Tarek stap ik eindelijk uit de schaduw… voor het beste resultaat, en voor een flinke dosis humor! Volg mijn avonturen – je zult er geen spijt van krijgen…",
             "characters_testimony": "Blateman is een hilarisch en uniek personage. Zijn avonturen zitten altijd vol verrassingen en gelach. Ik raad iedereen aan om zijn belevenissen te volgen! – Een enthousiaste fan",
             "characters_description-bobine": "Bobine is een jongen met blond haar en nogal opvallende tanden – bepaald niet het klassieke uiterlijk van een 'mooie jongen' die als held fungeert! Maar hij is scherp, soms een tikkeltje sluw en, bovenal, vindingrijk en opmerkzaam. Zijn gedrevenheid kent geen grenzen; hij hoopt de kneepjes van het superheldenvak te leren van zijn mentor, Blateman… Of is het misschien andersom – zou Bobine stiekem ook Blateman het een en ander kunnen bijbrengen? Soms overtreft de leerling immers de meester! Het duo 'B & B' is pure dynamiet – de perfecte combinatie om je mee te nemen op wilde avonturen, je aan het lachen te maken en je te laten onderdompelen in een reeks kleurrijke, actievolle belevenissen.",
-            "characters_description-blateman": "Blateman verhoudt zich tot avontuur zoals Batman zich verhoudt tot de vleermuis… enfin, trek daaruit je eigen conclusies. Blateman is een superheld die vaak gevaarlijk dicht bij een 'super-nul' in de buurt komt! Ondanks zijn buitengewone krachten en de snufjes die hij in zijn 'Blat-zakjes' bewaart, moet hij regelmatig een beroep doen op zijn assistente, Bobine, om zijn blunders recht te zetten. De arme, uiterst bekwame kakkerlak – al heeft ze natuurlijk wel vier linkerhanden…"
+            "characters_description-blateman": "Blateman verhoudt zich tot avontuur zoals Batman zich verhoudt tot de vleermuis… enfin, trek daaruit je eigen conclusies. Blateman is een superheld die vaak gevaarlijk dicht bij een 'super-nul' in de buurt komt! Ondanks zijn buitengewone krachten en de snufjes die hij in zijn 'Blat-zakjes' bewaart, moet hij regelmatig een beroep doen op zijn assistente, Bobine, om zijn blunders recht te zetten. De arme, uiterst bekwame kakkerlak – al heeft ze natuurlijk wel vier linkerhanden…",
+            "characters_description-dump": "Ronald Dump? Die naam zegt eigenlijk al genoeg! Een oplichter van vader op zoon, door en door louche en een bandiet met aristocratische allures: hij is een professionele zwendelaar en een schurk van de eerste klasse! Als voormalig misdaadbaas van Goudacity heeft hij jarenlang de stad in zijn greep gehouden met zijn kleine oplichtingspraktijken en grootschalige zwendel. Maar opgepast: slechte vrienden brengen je vroeg of laat altijd in de problemen! Blateman en Bobine hebben hem uiteindelijk achter de tralies gezet in het tweede album. Op naar de gevangenis, Ronald! Maar met een schurk als deze, wie weet hoelang de tralies hem kunnen tegenhouden? Een oplichter van zijn kaliber heeft tenslotte altijd nog wel een paar trucjes achter de hand… en waarschijnlijk ook enkele duistere plannetjes achter de tralies!"
         },
         "blateman": {
             "characters_signaletic-civic-name-blateman": "<strong>Burgerlijke naam:</strong> Blateman Devon Johnny",
@@ -67,15 +68,15 @@
             "characters_signaletic-danger-level-bobine": "<strong>Gevaarsniveau:</strong> nog in opleiding, maar nu al gevaarlijk getalenteerd"
         },
         "dump": {
-            "characters_signaletic-civic-name-dump": "<strong>Burgerlijke naam:</strong> tbd",
-            "characters_signaletic-scientific-name-dump": "<strong>Wetenschappelijke naam:</strong> tbd",
-            "characters_signaletic-classification-dump": "<strong>Classificatie:</strong> tbd",
-            "characters_signaletic-place-of-birth-dump": "<strong>Geboorteplaats:</strong> tbd",
-            "characters_signaletic-origin-dump": "<strong>Oorsprong:</strong> tbd",
-            "characters_signaletic-physical-characteristics-dump": "<strong>Uiterlijke kenmerken:</strong> tbd",
-            "characters_signaletic-psychological-profile-dump": "<strong>Psychologisch profiel:</strong> tbd",
-            "characters_signaletic-notable-feature-dump": "<strong>Opvallend kenmerk:</strong> tbd",
-            "characters_signaletic-danger-level-dump": "<strong>Gevaarsniveau:</strong> tbd"
+            "characters_signaletic-civic-name-dump": "<strong>Burgerlijke naam:</strong> Ronald Crookington Dump",
+            "characters_signaletic-scientific-name-dump": "<strong>Wetenschappelijke naam:</strong> wetenschappers zijn niet in hem geïnteresseerd (voorlopig toch niet)",
+            "characters_signaletic-classification-dump": "<strong>Classificatie:</strong> Een bandiet met aristocratische allures",
+            "characters_signaletic-place-of-birth-dump": "<strong>Geboorteplaats:</strong> Swindlerville, Massachusocks, U.S.A.",
+            "characters_signaletic-origin-dump": "<strong>Afkomst:</strong> Daar praten we liever niet over",
+            "characters_signaletic-physical-characteristics-dump": "<strong>Uiterlijke kenmerken:</strong> stevig gebouwd, met twijfelachtig oranjegeel haar",
+            "characters_signaletic-psychological-profile-dump": "<strong>Psychologisch profiel:</strong> door en door louche, een volleerde oplichter",
+            "characters_signaletic-notable-feature-dump": "<strong>Opvallende kenmerken:</strong> dol op machiavellistische plannetjes en vervalste voetbalwedstrijden",
+            "characters_signaletic-danger-level-dump": "<strong>Gevaarsniveau:</strong> een potentieel gevaar voor de hele (strip)wereld"
         },
         "signing": {
             "signing": "Signeersessies",

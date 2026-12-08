@@ -42,7 +42,8 @@
             "characters_introduction": "Hello,I’m Blateman! Je suis le cousin de Batman. Le vrai. Ce dernier a fait bien des efforts pour cacher mon existence! Mais en vain, grâce au dessinateur Vhenin et au scénariste Tarek, je sors de l’ombre… pour le meilleur et pour le rire! Suis mes aventures, tu ne le regretteras pas…",
             "characters_testimony": "Blateman est un personnage hilarant et unique. Ses aventures sont toujours pleines de surprises et de rires. Je recommande vivement de suivre ses péripéties! - Un fan enthousiaste",
             "characters_description-bobine": "Bobine, lui, est un gamin aux cheveux jaunes et à la dentition imposante. Pas une belle gueule donc, pour une Bobine! Mais il est futé, parfois un brin roublard, et surtout débrouillard et perspicace.Sa motivation est sans bornes; c’est auprès de Blateman, son maître de stage, qu’il compte apprendre les ficelles du métier de super-héros… À moins que ce ne soit le contraire, Bobine qui apprend à Blateman ?! Le disciple peut parfois dépasser le maître ! Le tandem « B & B », c’est de la dynamite et c’est la combinaison parfaite pour vous faire vivre de folles aventures, rire et voyager, au gré de leurs péripéties hautes en couleur.",
-            "characters_description-blateman": "Blateman est à l’aventure ce que Batman est à la chauve-souris… Euh, comprenez-y ce que vous voudrez. Blateman est un super-héros qui flirte souvent avec le super-zéro! Malgré ses pouvoirs extraordinaires et les tours qu’il cache dans ses Blat-Sacoches, il doit souvent compter sur son assistant, Bobine, pour rattraper ses bévues. C’est qu’elle a 4 mains gauches, la pauvre blatte de compet’…"
+            "characters_description-blateman": "Blateman est à l’aventure ce que Batman est à la chauve-souris… Euh, comprenez-y ce que vous voudrez. Blateman est un super-héros qui flirte souvent avec le super-zéro! Malgré ses pouvoirs extraordinaires et les tours qu’il cache dans ses Blat-Sacoches, il doit souvent compter sur son assistant, Bobine, pour rattraper ses bévues. C’est qu’elle a 4 mains gauches, la pauvre blatte de compet’…",
+            "characters_description-dump": "Ronald Dump ? Un nom qui en dit long ! Escroc de père en fils, louche jusqu'au bout des ongles et bandit à prétentions aristocratiques, c'est un arnaqueur professionnel et une crapule de première classe ! Ancien chef de la pègre de Goudacity, il a longtemps fait régner ses petites magouilles et ses grandes combines sur la ville. Mais attention, les mauvaises fréquentations finissent toujours par se payer ! Blateman et Bobine l'ont finalement mis sous les verrous dans le deuxième tome. Direction la prison, Ronald ! Mais avec un lascar pareil, qui sait combien de temps les barreaux vont réussir à le retenir ? Après tout, un escroc de son calibre a toujours plus d'un tour dans son sac… et probablement quelques combines derrière les barreaux !"
         },
         "blateman": {
             "characters_signaletic-civic-name-blateman": "<strong>Nom civil:</strong> Blateman Devon Johnny",
@@ -67,15 +68,15 @@
             "characters_signaletic-danger-level-bobine": "<strong>Niveau de dangerosité:</strong> en formation, mais déjà dangereusement talentueux"
         },
         "dump": {
-            "characters_signaletic-civic-name-dump": "<strong>Nom civil:</strong> à faire",
-            "characters_signaletic-scientific-name-dump": "<strong>Nom scientifique:</strong> à faire",
-            "characters_signaletic-classification-dump": "<strong>Classification:</strong> à faire",
-            "characters_signaletic-place-of-birth-dump": "<strong>Lieu de naissance:</strong> à faire",
-            "characters_signaletic-origin-dump": "<strong>Origine:</strong> à faire",
-            "characters_signaletic-physical-characteristics-dump": "<strong>Caractéristiques physiques:</strong> à faire",
-            "characters_signaletic-psychological-profile-dump": "<strong>Profil psychologique:</strong> à faire",
-            "characters_signaletic-notable-feature-dump": "<strong>Particularité notable:</strong> à faire",
-            "characters_signaletic-danger-level-dump": "<strong>Niveau de dangerosité:</strong> à faire"
+            "characters_signaletic-civic-name-dump": "<strong>Nom civil:</strong> Ronald Crookington Dump",
+            "characters_signaletic-scientific-name-dump": "<strong>Nom scientifique:</strong> les scientifiques ne s'intéressent pas à lui (pour l'instant)",
+            "characters_signaletic-classification-dump": "<strong>Classification:</strong> Bandit à prétentions aristocratiques",
+            "characters_signaletic-place-of-birth-dump": "<strong>Lieu de naissance:</strong> Swindlerville, Massagechaussettes, U.S.A.",
+            "characters_signaletic-origin-dump": "<strong>Origine:</strong> on préfère ne pas en parler",
+            "characters_signaletic-physical-characteristics-dump": "<strong>Caractéristiques physiques:</strong> corpulence imposante, cheveux d'un orange-jaune douteux",
+            "characters_signaletic-psychological-profile-dump": "<strong>Profil psychologique:</strong> louche jusqu'au bout des ongles, magouilleur patenté",
+            "characters_signaletic-notable-feature-dump": "<strong>Particularité notable:</strong> aime les plans machiavéliques et les matchs de foot truqués",
+            "characters_signaletic-danger-level-dump": "<strong>Niveau de dangerosité:</strong> un danger public en puissance pour le monde (de la BD) entier"
         },
         "signing": {
             "signing": "Dédicaces",
